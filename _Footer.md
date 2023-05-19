@@ -1,1 +1,0 @@
-`Author: zhsh, COS NKU 2023`
